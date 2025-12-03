@@ -1,0 +1,11 @@
+{
+  "camera_index": 0,
+  "admin": {
+    "username": "admin",
+    "password": {
+      "salt": "54edc88aa0550776f8d215f08e004e03",
+      "key": "ead57b5ed1778e44a635e190a3d5ee758f06bdbd1b20b6c66f5ffc83c1d31363",
+      "iter": 150000
+    }
+  }
+}
